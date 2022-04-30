@@ -24,4 +24,10 @@ EX.
 1. # is used for comments 
 2. short cut for multiline comments is ctrl/command+ ?
 
+### Variables Heading 
+
+Variables are case sensitive, can be in uppercase or in lowercase with different values 
+Ex. `a= 10`
+`A = "Saurabh"  `
+
 

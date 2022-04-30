@@ -12,4 +12,5 @@ Welcome to the testpython wiki!
 4. close inline editor 
 `exit()`
 
+5. Python uses indentation to indicate block of code. for example we don't need brackets around if block.
 

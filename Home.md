@@ -13,4 +13,9 @@ Welcome to the testpython wiki!
 `exit()`
 
 5. Python uses indentation to indicate block of code. for example we don't need brackets around if block.
+6. No need to declare variables, they are created when we assign values to them.
+EX. 
+`a = 5
+    b= "hello"`
+
 

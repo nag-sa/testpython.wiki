@@ -19,3 +19,9 @@ EX.
     b= "hello"`
 
 
+### Comments 
+
+1. # is used for comments 
+2. short cut for multiline comments is ctrl/command+ ?
+
+

@@ -30,4 +30,13 @@ Variables are case sensitive, can be in uppercase or in lowercase with different
 Ex. `a= 10`
 `A = "Saurabh"  `
 
+Allowed charters for variables will be (a-z, A-z, 0-9, _ )
+Ex. `a = 5, `
+`A= 6`
+`A1 = 3`
+`_aB = 4`
+
+Numeric numbers are. not allowed as first characters. 
+Ex. `1a = 5` (it's wrong naming convention)
+
 
